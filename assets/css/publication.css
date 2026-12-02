@@ -297,6 +297,24 @@
   color: #64748b;
 }
 
+.pub-abstract {
+  margin-top: 10px;
+}
+
+.pub-abstract > summary {
+  display: list-item;
+  width: fit-content;
+  list-style-position: inside;
+  cursor: pointer;
+}
+
+.pub-abstract p {
+  margin: 10px 0 0;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: #475569;
+}
+
 /* Responsive */
 @media (max-width: 720px) {
   .page-hero h1 {
