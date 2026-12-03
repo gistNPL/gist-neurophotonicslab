@@ -147,8 +147,59 @@
   vertical-align: middle;
 }
 
+/* DETAIL button pinned to the card's top-right corner */
+.member-card {
+  position: relative;
+}
+
 .member-actions {
-  margin-top: 10px;
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  margin: 0;
+}
+
+/* keep long names clear of the DETAIL button */
+.member-card.member-link .member-name {
+  padding-right: 84px;
+}
+
+/* ---------- Major chips (undergrad -> now) ---------- */
+
+.member-majors {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin: 0 0 10px;
+}
+
+.major-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.major-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.major-chip {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  line-height: 1.5;
+}
+
+.major-arrow {
+  color: #94a3b8;
+  font-weight: 700;
 }
 
 .detail-link {

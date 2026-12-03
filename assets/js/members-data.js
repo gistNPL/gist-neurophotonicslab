@@ -10,8 +10,27 @@
 //        - role:       title line under the name
 //        - details:    array of HTML strings (links allowed; lab-authored, no escaping applied)
 //        - detailPage: filename in /member/  (omit to make the card non-clickable)
+//        - majors:     optional { undergrad: "key", current: "key" } using keys from MAJORS below.
+//                      Same key = same color on every card. Add a new key to MAJORS for a new department.
 //
 // To add an alumnus, append a member to the relevant alumni group below.
+// Departments shown as colored chips on member cards (undergraduate -> current).
+// One key per department, so the same department always gets the same color.
+window.MAJORS = {
+  bmse:      { label: "Biomedical Science & Engineering",    bg: "#dbeafe", fg: "#1e40af" },
+  bme:       { label: "Biomedical Engineering",              bg: "#ccfbf1", fg: "#115e59" },
+  ai:        { label: "AI Graduate School",                  bg: "#fae8ff", fg: "#86198f" },
+  ee:        { label: "Electronic Engineering",              bg: "#fef3c7", fg: "#92400e" },
+  ece:       { label: "Electronics & Communication Eng.",    bg: "#ffedd5", fg: "#9a3412" },
+  cse:       { label: "Computer Science & Engineering",      bg: "#ede9fe", fg: "#5b21b6" },
+  eecs:      { label: "Electrical Eng. & Computer Science",  bg: "#e0e7ff", fg: "#3730a3" },
+  physics:   { label: "Physics",                             bg: "#ffe4e6", fg: "#9f1239" },
+  aerospace: { label: "Aerospace Engineering",               bg: "#e0f2fe", fg: "#075985" },
+  dental:    { label: "Dental Sciences",                     bg: "#ecfccb", fg: "#3f6212" },
+  biochem:   { label: "Biochemistry",                        bg: "#dcfce7", fg: "#166534" },
+  mech:      { label: "Mechanical Engineering",              bg: "#f5f5f4", fg: "#44403c" },
+};
+
 window.MEMBERS = [
   {
     section: "professor",
@@ -23,6 +42,7 @@ window.MEMBERS = [
         birthday: { month: 10, day: 28 },
         badge: "PI",
         role: "Full Professor, Department of Biomedical Science and Engineering (BMSE), GIST",
+        majors: { undergrad: "aerospace", current: "bmse" },
         details: [
           "Translational neurophotonic technologies; functional optical imaging &amp; neuromodulation",
           "Focus: neurovascular diseases, neuropathic pain (Director, Gliopathic Pain Research Center)",
@@ -69,6 +89,7 @@ window.MEMBERS = [
         name: "Gehan Fatima",
         birthday: { month: 10, day: 12 },
         role: "Research Fellow (REMAP InnoCORE)",
+        majors: { undergrad: "dental", current: "bmse" },
         details: [
           'Email: <a href="mailto:gehanfatima@gist.ac.kr">gehanfatima@gist.ac.kr</a>',
           "TEL: 062-715-2756",
@@ -88,6 +109,7 @@ window.MEMBERS = [
         name: "Akm Ashiquzzaman",
         birthday: { month: 6, day: 10 },
         role: "Ph.D Student",
+        majors: { undergrad: "cse", current: "bmse" },
         details: [
           "Research interests: AI-based image processing and optical setup for image acquisition",
           "Education: MS (Chonnam National University), B.Sc. (University of Asia Pacific)",
@@ -99,6 +121,7 @@ window.MEMBERS = [
         name: "Fatemeh Dehghan Nezhad Derarandash",
         birthday: { month: 4, day: 28 },
         role: "Ph.D Student",
+        majors: { undergrad: "bme", current: "bmse" },
         details: [
           'Email: <a href="mailto:f.dehghan.nezhad@gm.gist.ac.kr">f.dehghan.nezhad@gm.gist.ac.kr</a>',
           "TEL: 062-715-2761",
@@ -122,6 +145,7 @@ window.MEMBERS = [
         name: "Shudha Tasnim Iqbal",
         birthday: { month: 12, day: 13 },
         role: "Ph.D Student",
+        majors: { undergrad: "ece", current: "bmse" },
         details: [
           "Research interests: bio-inspired vision systems; translational optical design for medical imaging &amp; diagnostics",
         ],
@@ -149,6 +173,7 @@ window.MEMBERS = [
         name: "Tien Nhat Nguyen / Nguyen, Tien Nhat",
         birthday: { month: 7, day: 6 },
         role: "Integrated (M.S./Ph.D) Student",
+        majors: { undergrad: "bme", current: "bmse" },
         details: [
           "Education: Integrated MS-PhD Candidate (BMSE, GIST); GIST Research Assistant (2019–2021); B.S. Biomedical Engineering (HUST, Vietnam)",
         ],
@@ -159,6 +184,7 @@ window.MEMBERS = [
         name: "Sihyun Lee / 이시현",
         birthday: { month: 5, day: 11 },
         role: "Integrated (M.S./Ph.D) Student, GIST AI Graduate School",
+        majors: { undergrad: "ee", current: "ai" },
         details: [
           "Medical AI, biomedical/microscopy image enhancement, neurophotonics",
           'Email: <a href="mailto:tlgus7668@gm.gist.ac.kr">tlgus7668@gm.gist.ac.kr</a>',
@@ -170,6 +196,7 @@ window.MEMBERS = [
         name: "Jaebong Jo / 조재봉",
         birthday: { month: 1, day: 24 },
         role: "Integrated (M.S./Ph.D) Student, GIST Biomedical Engineering",
+        majors: { undergrad: "physics", current: "bmse" },
         details: [
           "Research interests: magnetic stimulation of neural systems; computational modeling of electromagnetic-neural interactions",
           'Email: <a href="mailto:philosophal@gm.gist.ac.kr">philosophal@gm.gist.ac.kr</a>',
@@ -212,6 +239,7 @@ window.MEMBERS = [
         name: "Nada Elnagar",
         birthday: { month: 8, day: 4 },
         role: "Integrated (M.S./Ph.D) Student",
+        majors: { undergrad: "biochem", current: "bmse" },
         details: [
           "Research interests: neuropathic pain, neurodegenerative diseases, molecular mechanisms of neural signaling, neurophotonics",
         ],
@@ -229,6 +257,7 @@ window.MEMBERS = [
         name: "Ethel Phiri",
         birthday: { month: 5, day: 20 },
         role: "Master",
+        majors: { undergrad: "bme", current: "bmse" },
         details: [
           "Research interests: Data Science",
         ],
@@ -245,6 +274,7 @@ window.MEMBERS = [
         image: "hyojeong.png",
         name: "Hyojeong Lee / 이효정",
         role: "Undergraduate Research Assistant, GIST EECS",
+        majors: { undergrad: "eecs" },
         details: [
           "Research interests: neural manifold, state-space analysis, theoretical modeling",
           'Email: <a href="mailto:hyojeonglee11190@gmail.com">hyojeonglee11190@gmail.com</a>',
@@ -255,6 +285,7 @@ window.MEMBERS = [
         image: "siyeon.png",
         name: "Siyeon Park / 박시연",
         role: "Intern",
+        majors: { undergrad: "ee" },
         details: [
           "Research interests: biomedical image processing, AI healthcare &amp; signal processing, optical imaging",
           "Education: M.S. / B.S. in Electronic Engineering, Chosun University",
@@ -265,6 +296,7 @@ window.MEMBERS = [
         image: "youngmin.png",
         name: "Youngmin Jung / 정영민",
         role: "Undergraduate Student",
+        majors: { undergrad: "mech" },
         details: [
           "Research interests: optical microscopy, fluorescence imaging, event based sensing",
         ],
