@@ -8,7 +8,7 @@
   <meta property="og:image" content="https://gistnpl.github.io/gist-neurophotonicslab/assets/img/main/main2.png" />
 
   <link rel="stylesheet" href="../assets/css/style.css?v=20261119-restore">
-  <link rel="stylesheet" href="../assets/css/member.css?v=20261203-majors">
+  <link rel="stylesheet" href="../assets/css/member.css?v=20261203-edu">
 </head>
 
 <body>
@@ -23,7 +23,7 @@
     © 2025 GIST Neurophotonics Lab. All rights reserved.
   </footer>
 
-  <script src="../assets/js/members-data.js?v=20261203-majors"></script>
+  <script src="../assets/js/members-data.js?v=20261203-edu"></script>
   <script>
   (function () {
     if (!window.MEMBERS_HELPERS) return;
@@ -47,21 +47,10 @@
         .map(d => `<div class="member-detail">${d}</div>`)
         .join('');
 
-      // Undergraduate -> current department chips; same department = same color (window.MAJORS).
-      const majorChip = (key) => {
-        const f = (window.MAJORS || {})[key];
-        if (!f) return '';
-        return `<span class="major-chip" style="background:${escape(f.bg)};color:${escape(f.fg)}">${escape(f.label)}</span>`;
-      };
-      const mj = m.majors || {};
-      const undergradChip = majorChip(mj.undergrad);
-      const currentChip = majorChip(mj.current);
-      const majorsHtml = undergradChip || currentChip
-        ? `<div class="member-majors">
-            ${undergradChip ? `<span class="major-item"><span class="major-label">Undergrad</span>${undergradChip}</span>` : ''}
-            ${undergradChip && currentChip ? '<span class="major-arrow" aria-hidden="true">&rarr;</span>' : ''}
-            ${currentChip ? `<span class="major-item"><span class="major-label">Now</span>${currentChip}</span>` : ''}
-          </div>`
+      // Education: undergraduate first, then M.S. / Ph.D. / Integrated.
+      const educationHtml = (m.education || []).length
+        ? `<dl class="member-education">${m.education.map(([deg, where]) =>
+            `<dt>${escape(deg)}</dt><dd>${where}</dd>`).join('')}</dl>`
         : '';
 
       const actionsHtml = m.detailPage
@@ -72,7 +61,7 @@
         <div class="member-text">
           <div class="member-name">${escape(m.name)}${badgeHtml}</div>
           ${m.role ? `<div class="member-role">${escape(m.role)}</div>` : ''}
-          ${majorsHtml}
+          ${educationHtml}
           ${detailsHtml}
           ${actionsHtml}
         </div>
