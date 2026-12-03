@@ -363,6 +363,25 @@ body:has(.gallery-lightbox[open]) {
   margin-top: 2rem;
 }
 
+/* Birthday photos: show the whole photo (no cropping), same row height */
+.birthday-photos .gallery-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.birthday-photos .gallery-item {
+  width: auto;
+  max-width: 100%;
+}
+
+.birthday-photos .gallery-item img {
+  width: auto;
+  max-width: 100%;
+  height: clamp(14rem, 40vw, 22rem);
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
 @media (max-width: 38rem) {
   .gallery-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
