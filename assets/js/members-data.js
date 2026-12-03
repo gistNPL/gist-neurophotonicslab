@@ -255,6 +255,7 @@ window.MEMBERS = [
       {
         image: "hyojeong.png",
         name: "Hyojeong Lee / 이효정",
+        birthday: { month: 11, day: 19 },
         role: "Undergraduate Research Assistant, GIST EECS",
         education: [["Undergraduate", "Electrical Engineering and Computer Science, GIST (current)"]],
         details: [

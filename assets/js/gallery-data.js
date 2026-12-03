@@ -7,8 +7,8 @@
 //   3. Run scripts/optimize-gallery.ps1 to generate card previews.
 //   4. (Optional) Add video: { youtubeId, title } to embed a YouTube
 //      player above that event's photo grid.
-//   5. For birthday photos, set birthday: true on the event so it appears
-//      in the Birthday tab for that year.
+//   5. For birthday photos, set birthday: { month, day } on the event so it
+//      appears under that month in the Birthday tab for that year.
 // To add a new citizenship award:
 //   1. Find the year in GALLERY_CITIZENSHIP and add { name, pdf } to its awards array.
 //      PDF filenames are relative to /assets/img/gallery/citizenship/.
@@ -17,6 +17,13 @@ window.GALLERY_YEARS = [
     year: 2026,
     // Events are listed newest-first (top of the page = most recent).
     events: [
+      // Birthday photos: shown only in the Birthday tab, under their month.
+      { title: "Fatemeh's birthday", birthday: { month: 4, day: 28 }, photos: ["2026_birthday_fatemeh.jpg"] },
+      { title: "Nhat's birthday", birthday: { month: 7, day: 6 }, photos: ["2026_birthday_nhat1.jpg", "2026_birthday_nhat2.jpg"] },
+      { title: "양지혜's birthday", birthday: { month: 8, day: 26 }, photos: ["2026_birthday_jihye.jpg"] },
+      { title: "Prof. Euiheon Chung's birthday", birthday: { month: 10, day: 28 }, photos: ["2026_birthday_euiheonchung.jpg"] },
+      { title: "Hyojeong's birthday", birthday: { month: 11, day: 19 }, photos: ["2026_birthday_hyojeong.jpg"] },
+      { title: "Seungjun's birthday", birthday: { month: 11, day: 26 }, photos: ["2026_birthday_seungjun.jpg"] },
       {
         title: "2026 NPL Summer Workshop",
         // Optional: a YouTube video shown above the photo grid.

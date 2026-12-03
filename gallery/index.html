@@ -81,8 +81,8 @@
     © 2025 GIST Neurophotonics Lab. All rights reserved.
   </footer>
 
-<script src="../assets/js/gallery-data.js?v=20261123-birthday"></script>
-<script src="../assets/js/members-data.js?v=20261123-birthday"></script>
+<script src="../assets/js/gallery-data.js?v=20261203-bday"></script>
+<script src="../assets/js/members-data.js?v=20261203-bday"></script>
 <script>
 (function () {
   if (!window.GALLERY_HELPERS) return;
@@ -205,15 +205,18 @@
       button.setAttribute('aria-pressed', button === selectedButton);
     }
     birthdayMonths.scrollLeft = selectedButton.offsetLeft - (birthdayMonths.clientWidth - selectedButton.offsetWidth) / 2;
+
+    // Birthday photos for the selected month and year, earliest day first.
+    const events = (galleryYears.find(group => group.year === Number(year))?.events || [])
+      .filter(event => event.birthday && event.birthday.month === month)
+      .sort((first, second) => first.birthday.day - second.birthday.day);
+    birthdayPhotosTitle.textContent = `${selectedButton.getAttribute('aria-label')} ${year} birthday photos`;
+    birthdayPhotos.hidden = events.length === 0;
+    birthdayPhotoEvents.innerHTML = events.map(event => renderGalleryEvent(Number(year), event, 'h4')).join('');
   }
 
   function showBirthdayYear() {
     showBirthdayMonth(selectedMonth);
-    const year = Number(birthdayYear.value);
-    const events = galleryYears.find(group => group.year === year)?.events.filter(event => event.birthday) || [];
-    birthdayPhotosTitle.textContent = `${year} birthday photos`;
-    birthdayPhotos.hidden = events.length === 0;
-    birthdayPhotoEvents.innerHTML = events.map(event => renderGalleryEvent(year, event, 'h4')).join('');
   }
 
   function openBirthday() {
