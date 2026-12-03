@@ -133,6 +133,16 @@ window.MEMBERS = [
         ],
         detailPage: "shudha.html",
       },
+      {
+        image: "siyeon.png",
+        name: "Siyeon Park / 박시연",
+        role: "Ph.D Student, GIST AX Graduate School (joining Spring 2027)",
+        education: [["Undergraduate", "Electronic Engineering, Chosun University"], ["M.S.", "Electronic Engineering, Chosun University"], ["Ph.D.", "AX Graduate School, GIST (Spring 2027)"]],
+        details: [
+          "Research interests: biomedical image processing, AI healthcare &amp; signal processing, optical imaging",
+        ],
+        detailPage: "siyeon.html",
+      },
     ],
   },
 
@@ -263,16 +273,6 @@ window.MEMBERS = [
           'Email: <a href="mailto:hyojeonglee11190@gmail.com">hyojeonglee11190@gmail.com</a>',
         ],
         detailPage: "hyojeong.html",
-      },
-      {
-        image: "siyeon.png",
-        name: "Siyeon Park / 박시연",
-        role: "Intern",
-        education: [["Undergraduate", "Electronic Engineering, Chosun University"], ["M.S.", "Electronic Engineering, Chosun University"]],
-        details: [
-          "Research interests: biomedical image processing, AI healthcare &amp; signal processing, optical imaging",
-        ],
-        detailPage: "siyeon.html",
       },
       {
         image: "youngmin.png",
