@@ -4,7 +4,7 @@
 //   1. Add an entry to this array (date in YYYY-MM-DD format, unique `id`)
 //      `thumbnail` is optional — cards and detail pages render fine without it.
 //   2. (Optional) Add detail-only fields: subtitle, description, paperTitle,
-//      closing, youtubeId (embeds a YouTube player on the detail page)
+//      closing, youtubeId, or galleryEvent: { year, id } to show Gallery photos.
 //   3. Done — main page card, news index, and /news/detail.html?id=<id>
 //      all render automatically, sorted by date (newest first).
 window.NEWS = [
@@ -29,8 +29,9 @@ window.NEWS = [
       "Erin Ahn과 Seoyeon Lee가 GIST Neurophotonics Lab의 겨울 인턴십에 합류했습니다.",
     thumbnail:
       "/gist-neurophotonicslab/assets/img/gallery/2026/thumbs/2026_winter_internship_01.jpeg.jpg",
+    galleryEvent: { year: 2026, id: "2026-npl-winter-internship" },
     description:
-      "The GIST Neurophotonics Lab welcomed Erin Ahn and Seoyeon Lee as winter interns in December 2026. See the Gallery for photos from the internship.",
+      "The GIST Neurophotonics Lab welcomed Erin Ahn and Seoyeon Lee as winter interns in December 2026.",
   },
 
   {

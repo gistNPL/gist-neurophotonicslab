@@ -44,6 +44,7 @@ window.GALLERY_YEARS = [
         ],
       },
       {
+        id: "2026-npl-winter-internship",
         title: "NPL Winter Internship (Dec 22) — Erin Ahn and Seoyeon Lee",
         photos: [
           "2026_winter_internship_01.jpeg",

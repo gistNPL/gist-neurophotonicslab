@@ -7,6 +7,7 @@
   <meta name="description" content="GIST Neurophotonics Lab: neurophotonics, biomedical imaging, and AI research" />
   <meta property="og:image" content="https://gistnpl.github.io/gist-neurophotonicslab/assets/img/main/main2.png" />
   <link rel="stylesheet" href="../assets/css/style.css?v=20261119-restore" />
+  <link rel="stylesheet" href="../assets/css/gallery.css?v=20261203-nocrop" />
   <style>
     .news-detail {
       max-width: 860px;
@@ -109,7 +110,8 @@
     © 2025 GIST Neurophotonics Lab. All rights reserved.
   </footer>
 
-  <script src="../assets/js/news.js?v=20261230-citizenship"></script>
+  <script src="../assets/js/gallery-data.js?v=20261230-internship-photos"></script>
+  <script src="../assets/js/news.js?v=20261230-internship-photos"></script>
   <script>
     (function () {
       const container = document.getElementById('news-detail-content');
@@ -131,6 +133,11 @@
 
       document.title = item.title + ' | GIST Neurophotonics Lab';
 
+      const gallery = window.GALLERY_HELPERS;
+      const galleryYear = window.GALLERY_YEARS?.find(group => group.year === item.galleryEvent?.year);
+      const galleryEvent = galleryYear?.events.find(event => event.id === item.galleryEvent.id);
+      const photos = gallery && galleryEvent ? galleryEvent.photos : [];
+
       const parts = [];
       parts.push(`<div class="news-detail-date">${escape(formatDate(item.date))}</div>`);
       parts.push(`<h1 class="news-detail-title">${escape(item.title)}</h1>`);
@@ -149,7 +156,7 @@
               allowfullscreen></iframe>
           </div>
         `);
-      } else if (item.thumbnail) {
+      } else if (item.thumbnail && photos.length === 0) {
         parts.push(`<img class="news-detail-hero" src="${escape(item.thumbnail)}" alt="${escape(item.title)}" />`);
       }
 
@@ -174,6 +181,20 @@
       }
       if (bodyParts.length > 0) {
         parts.push(`<div class="news-detail-body">${bodyParts.join('')}</div>`);
+      }
+      if (photos.length > 0) {
+        parts.push(`
+          <section class="gallery-grid" aria-label="Event photos">
+            ${photos.map((file, index) => `
+              <a class="gallery-item" href="${escape(gallery.photoUrl(galleryYear.year, file))}"
+                 target="_blank" rel="noopener"
+                 aria-label="Open full-size photo ${index + 1} of ${photos.length} in a new tab">
+                <img src="${escape(gallery.thumbnailUrl(galleryYear.year, file))}"
+                     alt="" loading="lazy" decoding="async" />
+              </a>
+            `).join('')}
+          </section>
+        `);
       }
 
       container.innerHTML = parts.join('');
