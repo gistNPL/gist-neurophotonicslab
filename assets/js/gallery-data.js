@@ -25,6 +25,46 @@ window.GALLERY_YEARS = [
       { title: "Hyojeong's birthday", birthday: { month: 11, day: 19 }, photos: ["2026_birthday_hyojeong.jpg"] },
       { title: "Seungjun's birthday", birthday: { month: 11, day: 26 }, photos: ["2026_birthday_seungjun.jpg"] },
       {
+        title: "NPL Year-End Party (Dec 30)",
+        photos: [
+          "2026_year_end_party_6641.jpg",
+          "2026_year_end_party_6635.jpg",
+          "2026_year_end_party_6630.jpg",
+          "2026_year_end_party_6616.jpg",
+          "2026_year_end_party_6621.jpg",
+          "2026_year_end_party_6608.jpg",
+          "2026_year_end_party_6612.jpg",
+        ],
+      },
+      {
+        title: "2026 NPL Annual Citizenship Award Nominations — Jaebong Jo and Hyojeong Lee",
+        photos: [
+          "2026_citizenship_nomination_jaebong.jpeg",
+          "2026_citizenship_nomination_hyojeong.jpeg",
+        ],
+      },
+      {
+        title: "NPL Winter Internship (Dec 22) — Erin Ahn and Seoyeon Lee",
+        photos: [
+          "2026_winter_internship_01.jpeg",
+          "2026_winter_internship_02.jpeg",
+          "2026_winter_internship_03.jpeg",
+          "2026_winter_internship_04.jpeg",
+          "2026_winter_internship_05.jpeg",
+          "2026_winter_internship_06.jpeg",
+        ],
+      },
+      {
+        title: "Wonkwang Hospital Visited",
+        photos: [
+          "2026_wonkwang_hospital_6374.jpg",
+          "2026_wonkwang_hospital_6382.jpg",
+          "2026_wonkwang_hospital_6415.jpg",
+          "2026_wonkwang_hospital_6424.jpg",
+          "2026_wonkwang_hospital_6464.jpg",
+        ],
+      },
+      {
         title: "2026 NPL Summer Workshop",
         // Optional: a YouTube video shown above the photo grid.
         video: {

@@ -37,7 +37,7 @@ window.MEMBERS = [
 
   {
     section: "research-professor",
-    title: "Research Professor",
+    title: "Special Professor",
     members: [
       {
         image: "young-ro-kim.png",
@@ -51,7 +51,7 @@ window.MEMBERS = [
       },
       {
         name: "Sang Seong Kim",
-        role: "Research Professor",
+        role: "Special Professor",
         details: [
           'Email: <a href="mailto:chiralcenter21@gmail.com">chiralcenter21@gmail.com</a>',
           "Drug development for alleviating ion channel-derived pain sensation",

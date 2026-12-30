@@ -9,6 +9,31 @@
 //      all render automatically, sorted by date (newest first).
 window.NEWS = [
   {
+    id: "2026-npl-citizenship-award-nominations",
+    date: "2026-12-30",
+    title: "Jaebong Jo and Hyojeong Lee nominated for the NPL Annual Citizenship Award",
+    summary:
+      "Jaebong Jo와 Hyojeong Lee가 2026 NPL Annual Citizenship Award 후보로 지명되었습니다.",
+    thumbnail:
+      "/gist-neurophotonicslab/assets/img/gallery/2026/thumbs/2026_citizenship_nomination_jaebong.jpeg.jpg",
+    description:
+      "Jaebong Jo and Hyojeong Lee were nominated for the 2026 NPL Annual Citizenship Award.",
+    closing: "Many congratulations to Jaebong and Hyojeong on their nominations!",
+  },
+
+  {
+    id: "2026-npl-winter-internship",
+    date: "2026-12-22",
+    title: "NPL Winter Internship welcomes Erin Ahn and Seoyeon Lee",
+    summary:
+      "Erin Ahn과 Seoyeon Lee가 GIST Neurophotonics Lab의 겨울 인턴십에 합류했습니다.",
+    thumbnail:
+      "/gist-neurophotonicslab/assets/img/gallery/2026/thumbs/2026_winter_internship_01.jpeg.jpg",
+    description:
+      "The GIST Neurophotonics Lab welcomed Erin Ahn and Seoyeon Lee as winter interns in December 2026. See the Gallery for photos from the internship.",
+  },
+
+  {
     id: "2026-summer-workshop",
     date: "2026-07-30",
     title: "NPL Summer Workshop 2026",
