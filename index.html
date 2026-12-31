@@ -5,12 +5,12 @@
   <title>GIST Neurophotonics Lab</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="GIST Neurophotonics Lab: neurophotonics, biomedical imaging, and AI research" />
-  <meta property="og:image" content="https://gistnpl.github.io/gist-neurophotonicslab/assets/img/main/main2.png" />
+  <meta property="og:image" content="https://gistnpl.github.io/gist-neurophotonicslab/assets/img/main/imaging-rail.webp" />
 
   <!-- 공통 스타일 -->
   <link rel="stylesheet" href="assets/css/style.css?v=20261119-restore" />
   <!-- 홈 전용 -->
-  <link rel="stylesheet" href="assets/css/home.css?v=20261119-restore" />
+  <link rel="stylesheet" href="assets/css/home.css?v=20261231-imaging" />
 </head>
 
 <body class="home">
@@ -36,39 +36,31 @@
   </nav>
 </header>
 
-<!-- =========================
-     HERO (2 IMAGES ONLY)
-========================= -->
-<section class="home-hero-dual">
-  <div class="hero-grid">
-    <figure class="hero-item hero-item-optic">
-      <img
-        src="assets/img/main/main2.png"
-        alt="Optical setup in the laboratory"
-      />
-    </figure>
+<!-- Research overview -->
+<section class="home-hero" aria-labelledby="welcome-title">
+  <img
+    class="hero-image"
+    src="assets/img/main/imaging-rail.webp"
+    width="1774"
+    height="887"
+    fetchpriority="high"
+    alt="A mouse under a microscope faces a display of cortical activity, with the optical setup on the right."
+  />
 
-    <figure class="hero-item hero-item-result">
-      <img
-        src="assets/img/main/main3.png"
-        alt="Representative neurophotonics result image"
-      />
-    </figure>
-  </div>
-
-  <div class="hero-overlay">
-    <div class="hero-content">
-      <span class="hero-kicker">GIST Neurophotonics Lab</span>
-      <h1>Welcome to NPL</h1>
-      <p>
-        Advancing neurophotonics through biomedical imaging,
-        computational analysis, and translational neuroscience.
-      </p>
-
-      <div class="hero-actions">
-        <a href="./research/" class="hero-btn hero-btn-primary">Explore Research</a>
-        <a href="./member/" class="hero-btn hero-btn-secondary">Meet Our Team</a>
-      </div>
+  <div class="hero-content">
+    <h1 id="welcome-title">Welcome to NPL</h1>
+    <p>
+      Advancing neurophotonics through biomedical imaging,
+      computational analysis, and translational neuroscience.
+    </p>
+    <div class="hero-actions">
+      <a href="./research/" class="hero-btn hero-btn-primary">
+        Explore Research
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M1 8H14M8 2l6 6-6 6" />
+        </svg>
+      </a>
+      <a href="./member/" class="hero-btn hero-btn-secondary">Meet Our Team</a>
     </div>
   </div>
 </section>
