@@ -187,6 +187,13 @@ window.GALLERY_YEARS = [
 
 window.GALLERY_CITIZENSHIP = [
   {
+    year: 2026,
+    awards: [
+      { name: "JaeBong JO",     pdf: "2026_CITIZENSHIP%20AWARD%20(JBJ_Jaebong%20JO).pdf" },
+      { name: "Hyo-jeong LEE",  pdf: "2026_CITIZENSHIP%20AWARD%20(HJL_Hyo-jeong%20LEE).pdf" },
+    ],
+  },
+  {
     year: 2025,
     awards: [
       { name: "Daeun ROH",   pdf: "2025_CITIZENSHIP%20AWARD%20(DER_Daeun%20ROH).pdf" },
